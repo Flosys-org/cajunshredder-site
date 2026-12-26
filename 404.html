@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Cajun Shredder</title>
+  <meta name="description" content="That page is not on the Cajun Shredder site. Return home or request a site survey.">
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var host = location.hostname;
+      var base = "/";
+      if (host.indexOf("github.io") !== -1) {
+        var segs = location.pathname.split("/").filter(Boolean);
+        if (segs.length) base = "/" + segs[0] + "/";
+      }
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./">
+        <img src="./assets/img/logo-white.png" alt="Cajun Shredder" width="148" height="68">
+      </a>
+      <nav class="site-nav is-open" aria-label="Primary" style="position:static;display:block;background:transparent;border:0;padding:0">
+        <ul style="display:flex;gap:12px">
+          <li><a href="./">Home</a></li>
+          <li><a href="./contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="section">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1>This ground hasn't been cleared.</h1>
+      <p class="lede">The page you asked for is not on this site. Head back home, or invite Kip out for a site survey.</p>
+      <div class="hero__actions" style="margin-top:24px">
+        <a class="btn btn--ink" href="./">
+          <span class="btn__label" data-label="Back to Home"><span>Back to Home</span></span>
+        </a>
+        <a class="link-draw" href="./contact/">Request a Site Survey</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-meta">Cajun Shredder · Blanco, Texas · <a href="tel:+17134160541">(713) 416-0541</a></div>
+  </footer>
+</body>
+</html>
