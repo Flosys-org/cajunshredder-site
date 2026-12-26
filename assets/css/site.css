@@ -876,7 +876,7 @@ p {
   color: var(--ink);
 }
 
-.field input,
+.field input:not([type="checkbox"]):not([type="hidden"]),
 .field select,
 .field textarea {
   width: 100%;
@@ -916,18 +916,67 @@ p {
   gap: 8px;
 }
 
-.check {
+.field .check {
   display: flex;
+  flex-direction: row;
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  font-weight: 500;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-weight: 600;
+  cursor: pointer;
 }
 
-.check input {
+.check input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: 0 0 18px;
   width: 18px;
   height: 18px;
+  min-height: 18px;
+  margin: 0;
+  padding: 0;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 4px;
+  background: #fff;
   accent-color: var(--accent);
+}
+
+.check input[type="checkbox"]:checked {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23F6F3EC' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 8.2 6.6 11.2 12.5 4.8'/%3E%3C/svg%3E");
+  background-size: 14px 14px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.check input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.check:has(input:checked) {
+  border-color: rgba(154, 62, 24, 0.35);
+  background: #f3ebe3;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .check:hover {
+    border-color: var(--line-strong);
+    background: var(--paper-2);
+  }
+}
+
+@media (min-width: 720px) {
+  .check-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .hp {
