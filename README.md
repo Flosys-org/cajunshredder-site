@@ -2,7 +2,7 @@
 
 Static marketing site for **Cajun Shredder — Land Clearing & Land Management in Blanco, TX**.
 
-- Production domain (after DNS cutover): [cajunshredder.com](https://cajunshredder.com)
+- Production domain: [cajunshredder.com](https://cajunshredder.com)
 - GitHub Pages preview: [flosys-org.github.io/cajunshredder-site](https://flosys-org.github.io/cajunshredder-site/)
 
 This repository is plain HTML, CSS, and JavaScript. Paths are relative so the same files work on the GitHub Pages project URL and later on the custom domain.
@@ -25,4 +25,4 @@ Then open `http://localhost:8080/`.
 
 ## Deploy
 
-Merging to `main` publishes through `.github/workflows/deploy-pages.yml`. Do not add a `CNAME` file until DNS cutover is approved. Leave Google Workspace MX, SPF, DKIM, and DMARC records unchanged.
+Merging to `main` publishes through `.github/workflows/deploy-pages.yml`. The `CNAME` file points GitHub Pages at `cajunshredder.com`. Leave Google Workspace MX, SPF, DKIM, and DMARC records unchanged.
